@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harshita U Athale | Product Management, Retail</title>
+  <meta name="description" content="Harshita U Athale: Quality and business analysis professional transitioning into Product Management in the retail domain.">
+  <style>
+    :root {
+      --bg: #faf8f5;
+      --surface: #ffffff;
+      --text: #1f1f1f;
+      --muted: #5f5f5f;
+      --accent: #b5562b;
+      --accent-dark: #8f4120;
+      --border: #e6e1da;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; scroll-padding-top: 70px; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { color: inherit; }
+    .container { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+
+    /* Navigation */
+    nav {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(250, 248, 245, 0.95);
+      border-bottom: 1px solid var(--border);
+    }
+    nav .container {
+      display: flex; justify-content: space-between; align-items: center;
+      height: 60px; flex-wrap: wrap;
+    }
+    .logo { font-weight: 700; text-decoration: none; letter-spacing: 0.5px; }
+    .nav-links a {
+      margin-left: 20px; text-decoration: none; color: var(--muted); font-size: 0.95rem;
+    }
+    .nav-links a:hover { color: var(--accent); }
+
+    /* Hero */
+    .hero { padding: 80px 0 60px; }
+    .eyebrow { color: var(--accent); font-weight: 600; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1px; }
+    h1 { font-size: clamp(2rem, 5vw, 3rem); line-height: 1.2; margin: 12px 0 18px; }
+    .lead { font-size: 1.1rem; color: var(--muted); max-width: 680px; }
+
+    /* Buttons */
+    .buttons { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn {
+      display: inline-block; padding: 12px 22px; border-radius: 8px;
+      text-decoration: none; font-weight: 600; font-size: 0.95rem;
+      border: 2px solid var(--accent); transition: all 0.2s ease;
+    }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-primary:hover { background: var(--accent-dark); border-color: var(--accent-dark); }
+    .btn-outline { background: transparent; color: var(--accent); }
+    .btn-outline:hover { background: var(--accent); color: #fff; }
+
+    /* Sections */
+    section { padding: 60px 0; border-top: 1px solid var(--border); }
+    h2 { font-size: 1.8rem; margin-bottom: 16px; }
+    h3 { font-size: 1.25rem; margin-bottom: 8px; }
+    .section-label { color: var(--accent); font-size: 0.85rem; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; }
+    p + p { margin-top: 14px; }
+
+    /* Cards */
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; margin-top: 28px; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+      padding: 24px; display: flex; flex-direction: column;
+    }
+    .card p { color: var(--muted); font-size: 0.95rem; }
+    .card .tags { color: var(--accent); font-size: 0.85rem; margin: 10px 0 16px; }
+    .card .btn { margin-top: auto; align-self: flex-start; }
+    .tag-note { font-size: 0.85rem; color: var(--muted); margin-top: 6px; }
+
+    /* Skills */
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+    .chip {
+      background: var(--surface); border: 1px solid var(--border);
+      padding: 6px 14px; border-radius: 999px; font-size: 0.9rem;
+    }
+
+    /* Footer */
+    footer { padding: 40px 0; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.9rem; }
+
+    @media (max-width: 600px) {
+      .hero { padding: 50px 0 40px; }
+      .nav-links a { margin-left: 14px; font-size: 0.85rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="container">
+      <a href="#home" class="logo">HARSHITA.</a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#case-studies">Case Studies</a>
+        <a href="#prototype">Prototype</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <header id="home" class="hero">
+    <div class="container">
+      <p class="eyebrow">Product Management | Retail Domain</p>
+      <h1>Turning customer friction into products people actually use.</h1>
+      <p class="lead">
+        I'm Harshita U Athale, a Quality Engineering Analyst at Infosys with 5+ years in business analysis, QA, and Agile delivery.
+        I'm transitioning into Product Management, focused on retail, and I build product thinking through research, case studies, and working prototypes.
+      </p>
+      <div class="buttons">
+        <a class="btn btn-primary" href="#case-studies">View Case Studies</a>
+        <a class="btn btn-outline" href="https://tohfa-gifting.vercel.app/" target="_blank" rel="noopener">Try Tohfa Prototype ↗</a>
+        <a class="btn btn-outline" href="mailto:harshitaumdekar@gmail.com?subject=Portfolio%20enquiry">Email Me</a>
+      </div>
+    </div>
+  </header>
+
+  <section id="about">
+    <div class="container">
+      <p class="section-label">01 / About</p>
+      <h2>From quality engineering to product thinking.</h2>
+      <p>
+        I started as a Systems Engineer at Tata Consultancy Services (2020 to 2022), then joined Infosys in July 2022
+        as a Quality Engineering Analyst across 3 Agile squads. I owned requirements, acceptance criteria, and release readiness, and cut defect leakage by about 25%.
+        Across both roles I've worked closely with product owners, developers, and stakeholders to turn requirements into releases that work for real users.
+      </p>
+      <p>
+        I'm now pursuing the Strategic Product Management Programme at IIT Roorkee. My approach is simple: understand the user problem,
+        size who it affects, compare options with clear trade-offs, and define how success would be measured.
+      </p>
+      <div class="chips">
+        <span class="chip">Product Discovery</span>
+        <span class="chip">PRDs</span>
+        <span class="chip">User Research</span>
+        <span class="chip">Business Analysis</span>
+        <span class="chip">Agile Delivery</span>
+        <span class="chip">Quality Assurance</span>
+        <span class="chip">SQL</span>
+        <span class="chip">Figma</span>
+        <span class="chip">Jira</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="case-studies">
+    <div class="container">
+      <p class="section-label">02 / Case Studies</p>
+      <h2>Problem-led product work.</h2>
+      <p>Each case study covers the user problem, who it affects, options considered, my recommendation, success metrics, and next steps.</p>
+
+      <div class="grid">
+        <article class="card">
+          <h3>Quick-Commerce Checkout Threshold</h3>
+          <p>Users struggle to add the exact amount needed to reach cart-threshold offers. This case study proposes an auto-filter solution and measures its impact.</p>
+          <p class="tags">Quick Commerce | Checkout | Conversion</p>
+          <a class="btn btn-outline" href="YOUR-CASE-STUDY-LINK-1" target="_blank" rel="noopener">Read Case Study ↗</a>
+        </article>
+
+        <article class="card">
+          <h3>Tohfa: Gift Discovery Platform</h3>
+          <p>Gift shoppers compare options across several marketplaces. This research explores a single discovery layer that helps users find the right gift faster.</p>
+          <p class="tags">Retail | User Research | Discovery</p>
+          <a class="btn btn-outline" href="Tohfa-Case-Study.pdf" target="_blank" rel="noopener">Read Case Study ↗</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="prototype">
+    <div class="container">
+      <p class="section-label">03 / Prototype</p>
+      <h2>Tohfa: a working prototype.</h2>
+      <p>
+        Tohfa is a personalized gifting platform I built as an IIT Roorkee program project. I wrote the PRD, prioritized P0/P1 features and MVP scope, and built a working prototype. Explore the live version to see the flow for yourself.
+      </p>
+      <div class="buttons">
+        <a class="btn btn-primary" href="https://tohfa-gifting.vercel.app/" target="_blank" rel="noopener">Open Tohfa Prototype ↗</a>
+      </div>
+      <p class="tag-note">
+        Built in Google AI Studio with recipient circles, discovery, search, order tracking and reminders. Based on a survey of 150+ gift buyers, with 23 personalized-gift merchants mapped for a three-wave partner rollout.
+      </p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <p class="section-label">04 / Contact</p>
+      <h2>Let's talk about product.</h2>
+      <p>I'm looking for Product Manager roles in the retail domain, in Mumbai, Pune, or remote.</p>
+      <p>
+        <strong>Email:</strong> harshitaumdekar@gmail.com<br>
+        <strong>Phone:</strong> +91 88394 87579<br>
+        <strong>Location:</strong> Mumbai, Maharashtra
+      </p>
+      <div class="buttons">
+        <a class="btn btn-primary" href="mailto:harshitaumdekar@gmail.com?subject=Portfolio%20enquiry">Email Me</a>
+        <a class="btn btn-outline" href="https://www.linkedin.com/in/harshita-u-athale-b01895346" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a class="btn btn-outline" href="HARSHITA_U_ATHALE.pdf" target="_blank" rel="noopener">Download Resume ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      © 2026 Harshita U Athale. Built as a standalone, responsive HTML portfolio.
+    </div>
+  </footer>
+
+</body>
+</html>
